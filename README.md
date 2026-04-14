@@ -9,3 +9,7 @@ Interactive motivational quote generator with beautiful modern design. Built wit
 2. **Favorites** - Add your favorite quotes to favorites
 3. **Copy to Clipboard** - Copy quotes with one click
 4. **Local Storage** - Favorite quotes are saved in browser
+
+The project looks like:
+
+![quotes](./quotes.gif)
